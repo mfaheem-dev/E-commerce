@@ -1,0 +1,295 @@
+.caption {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  right: auto;
+  bottom: auto;
+  transform: translateY(-50%);
+  text-align: left;
+  color: #ffd700;
+  width: 40%;
+}
+
+.caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.caption p {
+  font-size: 1.2rem;
+  color: #fff8b0;
+  margin-top: 10px;
+}
+
+.dashboard{
+
+    padding:40px;
+    background:#f8f9fa;
+    min-height:100vh;
+
+}
+
+
+.title{
+
+    text-align:center;
+    font-size:35px;
+    font-weight:700;
+    margin-bottom:40px;
+
+}
+
+
+
+.categorySection{
+
+    margin-bottom:50px;
+
+}
+
+
+
+.categoryTitle{
+
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:25px;
+    border-left:5px solid #ff9800;
+    padding-left:15px;
+
+}
+
+
+
+
+.card{
+
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    height:100%;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+
+
+
+.imageBox{
+
+    height:230px;
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+
+.imageBox img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+
+}
+
+
+
+.card:hover img{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+.badge{
+
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:red;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:14px;
+    z-index:2;
+
+}
+
+
+
+.cardBody{
+
+    padding:20px;
+
+}
+
+
+
+.cardBody h3{
+
+    font-size:20px;
+    font-weight:700;
+
+}
+
+
+
+.brand{
+
+    color:#777;
+    font-size:15px;
+
+}
+
+
+
+.price{
+
+    margin:15px 0;
+    display:flex;
+    gap:10px;
+    align-items:center;
+
+}
+
+
+
+.oldPrice{
+
+    text-decoration:line-through;
+    color:#999;
+
+}
+
+
+
+.discountPrice{
+
+    color:#e91e63;
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+
+
+.cardBody button{
+
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+
+
+.cardBody button:hover{
+
+    background:#ff9800;
+
+}
+
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 992px) {
+  .caption {
+    width: 50%;
+    left: 5%;
+    right: auto;
+    text-align: left;
+  }
+
+  .caption h1 {
+    font-size: 2.2rem;
+  }
+
+  .caption p {
+    font-size: 1rem;
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .caption {
+    width: 85%;
+    left: 20px;
+    right: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: left;
+  }
+
+  .caption h1 {
+    font-size: 1.7rem;
+  }
+
+  .caption p {
+    font-size: 0.9rem;
+  }
+  .title{
+
+    font-size:28px;
+
+}
+
+
+.categoryTitle{
+
+    font-size:22px;
+
+}
+
+
+.imageBox{
+
+    height:200px;
+
+}
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .caption {
+    width: 90%;
+    left: 15px;
+    right: auto;
+    text-align: left;
+  }
+
+  .caption h1 {
+    font-size: 1.3rem;
+  }
+
+  .caption p {
+    font-size: 0.8rem;
+  }
+}

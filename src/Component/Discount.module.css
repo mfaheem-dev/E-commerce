@@ -1,0 +1,318 @@
+.container {
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.imageBox {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.cardBody {
+  padding: 15px;
+}
+
+.cardBody h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.brand {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.discountPrice {
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.btn {
+  width: 100%;
+  border: none;
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* ==========================
+   ORDER MODAL
+========================== */
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalBox {
+  background: #fff;
+  width: 90%;
+  max-width: 500px;
+
+  max-height: 90vh; /* Screen se bara na ho */
+  overflow-y: auto; /* Scroll enable */
+
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* Scrollbar Styling */
+.modalBox::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modalBox::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.modalBox::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+/* Header */
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  color: #333;
+}
+
+/* Close Button */
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #666;
+}
+
+.closeBtn:hover {
+  color: red;
+}
+
+/* Product Info */
+.productInfo {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.productInfo img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.productInfo h4 {
+  margin: 0;
+  color: #222;
+}
+
+.productInfo p {
+  margin-top: 5px;
+  color: #666;
+}
+
+/* Form */
+.orderForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orderForm input,
+.orderForm textarea,
+.orderForm select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.orderForm input:focus,
+.orderForm textarea:focus,
+.orderForm select:focus {
+  border-color: #007bff;
+}
+
+/* Submit Button */
+.orderForm button[type="submit"] {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.orderForm button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Animation */
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .modalBox {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .productInfo {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px) {
+  .modalBox {
+    max-width: 100%;
+  }
+
+  .productInfo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .productInfo h4 {
+    font-size: 18px;
+  }
+
+  .modalHeader h3 {
+    font-size: 20px;
+  }
+
+  .orderForm {
+    padding: 15px;
+  }
+}
+/* Tablet */
+
+@media (max-width: 768px) {
+  .imageBox {
+    height: 220px;
+  }
+
+  .cardBody h3 {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .container {
+    padding: 15px;
+  }
+
+  .imageBox {
+    height: 200px;
+  }
+
+  .price {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .discountPrice {
+    font-size: 18px;
+  }
+}
